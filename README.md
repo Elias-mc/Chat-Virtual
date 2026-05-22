@@ -97,11 +97,11 @@ Cliente                          Servidor (Socket.io)
 Chat-Virtual/
 ├── client/
 │   └── index.html        # Frontend completo (HTML + CSS + JS en un solo archivo)
-├── server.js             # Servidor Express + Socket.io
+├── server/             
+└── index.js              # Servidor Express + Socket.io
 ├── .env                  # Variables de entorno (no se sube al repo)
-├── .env.example          # Plantilla de variables de entorno
-├── package.json
-└── README.md
+└── package.json
+ 
 ```
 
 ---
