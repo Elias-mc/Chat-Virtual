@@ -98,7 +98,7 @@ Chat-Virtual/
 ├── client/
 │   └── index.html        # Frontend completo (HTML + CSS + JS en un solo archivo)
 ├── server/             
-└── index.js              # Servidor Express + Socket.io
+│   └── index.js          # Servidor Express + Socket.io
 ├── .env                  # Variables de entorno (no se sube al repo)
 └── package.json
  
